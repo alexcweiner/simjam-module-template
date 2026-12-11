@@ -7,9 +7,10 @@
       "version": "latest"
     },
     {
-      "type": "local",
-      "name": "hackathons_alex-w",
-      "executable_path": "/Users/alexweiner/Projects/viam-sim-jam/dist/main"
+      "type": "registry",
+      "name": "hackathons_fruits",
+      "module_id": "hackathons:fruits",
+      "version": "latest"
     }
   ],
   "components": [
@@ -76,7 +77,7 @@
     {
       "name": "simjam-test",
       "api": "rdk:service:generic",
-      "model": "hackathons:alex-w:simjam-test",
+      "model": "hackathons:fruits:simjam-test",
       "attributes": {
         "world": "sim-world"
       }
