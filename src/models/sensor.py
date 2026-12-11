@@ -63,11 +63,8 @@ def _plan(min_total: float, max_total: float) -> Optional[List[List[str]]]:
     return None
 
 
-# IMPORTANT: Do not change the class name or the MODEL triplet below.
-# The platform uses these auto-generated values to identify your module.
-# Changing them will break your inline module.
 class Sensor(Sensor, EasyResource):
-    MODEL: ClassVar[Model] = Model(ModelFamily("hackathons", "c8e3ae99-b140-4c97-8f54-1771f6ce3312"), "sensor")
+    MODEL: ClassVar[Model] = Model(ModelFamily("hackathons", "fruits"), "sensor")
 
     @classmethod
     def new(cls, config: ComponentConfig, dependencies: Mapping[ResourceName, ResourceBase]) -> Self:

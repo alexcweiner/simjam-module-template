@@ -929,7 +929,7 @@
           "container_2_g": "scale-2"
         }
       },
-      "model": "hackathons:c8e3ae99-b140-4c97-8f54-1771f6ce3312:sensor",
+      "model": "hackathons:fruits:sensor",
       "name": "container-weights"
     },
     {
@@ -1020,22 +1020,6 @@
       "version": "latest"
     },
     {
-      "module_id": "hackathons:ea3f46b7-b98b-449c-80f3-1130df292266",
-      "name": "hackathons_ea3f46b7-b98b-449c-80f3-1130df292266",
-      "reload_enabled": true,
-      "reload_time": "2026-12-11T20:31:26Z",
-      "type": "registry",
-      "version": "latest"
-    },
-    {
-      "module_id": "hackathons:c8e3ae99-b140-4c97-8f54-1771f6ce3312",
-      "name": "hackathons_c8e3ae99-b140-4c97-8f54-1771f6ce3312",
-      "reload_enabled": true,
-      "reload_time": "2026-12-11T20:48:33Z",
-      "type": "registry",
-      "version": "latest"
-    },
-    {
       "module_id": "viam:robotiq-epick",
       "name": "viam_robotiq-epick",
       "type": "registry",
@@ -1045,7 +1029,7 @@
       "module_id": "hackathons:fruits",
       "name": "hackathons_fruits",
       "type": "registry",
-      "version": "0.0.1"
+      "version": "0.0.2"
     },
     {
       "module_id": "viam:system-audio",
@@ -1099,7 +1083,7 @@
         "target_g": 300,
         "world": "sim-world"
       },
-      "model": "hackathons:ea3f46b7-b98b-449c-80f3-1130df292266:generic-service",
+      "model": "hackathons:fruits:generic-service",
       "name": "code-1"
     },
     {
