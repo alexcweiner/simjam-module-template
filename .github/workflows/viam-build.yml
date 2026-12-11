@@ -8,8 +8,7 @@
 #   viam_key_id
 #   viam_key_value
 # Tag a version with no "v" prefix, for example 0.0.2, and push the tag.
-# The action publishes the repo-root module (hackathons:fruits). It does not
-# publish the inline-module snapshots under modules/.
+# The action publishes hackathons:fruits, including the pick service and the container-weight sensor.
 
 on:
   push:

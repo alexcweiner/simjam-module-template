@@ -211,9 +211,8 @@ def best_subset(weights: Dict[str, float], target: float) -> List[str]:
 
 
 
-# IMPORTANT: Do not change the class name or the MODEL triplet below.
 class GenericService(Generic, EasyResource):
-    MODEL: ClassVar[Model] = Model(ModelFamily("hackathons", "ea3f46b7-b98b-449c-80f3-1130df292266"), "generic-service")
+    MODEL: ClassVar[Model] = Model(ModelFamily("hackathons", "fruits"), "generic-service")
 
     world: GenericComponent
     gripper: Gripper
