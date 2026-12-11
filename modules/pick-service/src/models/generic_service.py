@@ -44,15 +44,14 @@ DEFAULT_POSITIONS: Dict[str, List[float]] = {
 DEFAULT_POSITION_JOINTS_DEG: Dict[str, List[float]] = {
     "above_berries": [-17.23, -97.34, 108.88, -101.54, -90.0, -107.23],
 }
-# Berry pool masses in grams (sim-world props berry-1..berry-30 = strawberry meshes
-# berry_00..berry_29; mass = mesh volume_cm3 from manifest.csv).
+# Berry masses in grams (must match sim-world props berry-1..berry-30; all 7-20 g).
 DEFAULT_BERRIES: Dict[str, float] = {
-    "berry-1": 20.9, "berry-2": 14.7, "berry-3": 12.5, "berry-4": 33.6, "berry-5": 20.7,
-    "berry-6": 23.9, "berry-7": 23.3, "berry-8": 9.5, "berry-9": 33.2, "berry-10": 33.8,
-    "berry-11": 20.5, "berry-12": 7.0, "berry-13": 46.0, "berry-14": 11.5, "berry-15": 19.8,
-    "berry-16": 32.2, "berry-17": 34.5, "berry-18": 9.3, "berry-19": 16.2, "berry-20": 16.0,
-    "berry-21": 7.5, "berry-22": 11.6, "berry-23": 8.3, "berry-24": 17.7, "berry-25": 12.4,
-    "berry-26": 46.1, "berry-27": 15.4, "berry-28": 19.5, "berry-29": 8.1, "berry-30": 21.4,
+    "berry-1": 11.62, "berry-2": 9.56, "berry-3": 8.83, "berry-4": 15.84, "berry-5": 11.56,
+    "berry-6": 12.62, "berry-7": 12.42, "berry-8": 7.83, "berry-9": 15.71, "berry-10": 15.91,
+    "berry-11": 11.49, "berry-12": 7.0, "berry-13": 19.97, "berry-14": 8.5, "berry-15": 11.26,
+    "berry-16": 15.38, "berry-17": 16.14, "berry-18": 7.76, "berry-19": 10.06, "berry-20": 9.99,
+    "berry-21": 7.17, "berry-22": 8.53, "berry-23": 7.43, "berry-24": 10.56, "berry-25": 8.8,
+    "berry-26": 20.0, "berry-27": 9.79, "berry-28": 11.16, "berry-29": 7.37, "berry-30": 11.78,
 }
 
 # Strawberry geometry for grasping from camera detections.
