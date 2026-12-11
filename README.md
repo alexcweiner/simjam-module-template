@@ -6,8 +6,8 @@
 TODO: two or three sentences. What is the scene, what does the robot do, and
 what does a passing run look like?
 
-- Simulator: TODO MuJoCo on a laptop | MuJoCo in the cloud | Isaac Sim in the cloud
-- Module: `hackathons:simjam-template`
+- Simulator: MuJoCo on a laptop
+- Module: `hackathons:alex-w`
 - Team: TODO
 - Video: TODO
 
@@ -15,10 +15,25 @@ what does a passing run look like?
 
 <!-- For a stranger with a Viam account and nothing else. -->
 
-1. Create a machine in the Viam app.
-2. CONFIGURE tab, JSON view, paste [`machine-configs/mujoco.json`](machine-configs/mujoco.json) or [`machine-configs/isaac.json`](machine-configs/isaac.json), whichever simulator this entry uses. Save.
-3. TODO: start the simulator (laptop viam-server, or Start simulation in the app).
-4. TODO: what to wait for in LOGS, and how long the first start takes.
+1. Create a machine in the Hackathons org, location Sim Jam.
+2. CONFIGURE tab, JSON view, paste [`machine-configs/mujoco.json`](machine-configs/mujoco.json). Save.
+3. Start `viam-server` on this Apple Silicon laptop. MuJoCo runs inside that local server. Do not start a cloud simulation. `viam-server` is already installed here, and another machine is already using `/etc/viam.json`, so do not run the sudo reinstall from the setup page. This machine's cloud credentials live in `~/.viam-alex-w/viam.json` (not in git). Start it with:
+
+```sh
+VIAM_HOME=$HOME/.viam-alex-w viam-server -config $HOME/.viam-alex-w/viam.json
+```
+4. On the LOGS tab, wait for the MuJoCo module's first-run script. The first start downloads about 250 MB and can take several minutes. Lines that say `got stderr` during that install are normal. The world is ready after a log line for `first run script succeeded`, then `sim-world`, `pick-arm`, `scene-cam`, and the local `hackathons:alex-w` module start. Later starts take seconds.
+
+`machine-configs/mujoco.json` points the control module at a local executable, `/Users/alexweiner/Projects/viam-sim-jam/dist/main`, because `hackathons:alex-w` is not registered yet. Build that binary with `./setup.sh && ./build.sh` before saving the config. After `viam module create` and a cloud release, replace that local entry with:
+
+```json
+{
+  "type": "registry",
+  "name": "hackathons_alex-w",
+  "module_id": "hackathons:alex-w",
+  "version": "latest"
+}
+```
 
 ## Run the task
 
