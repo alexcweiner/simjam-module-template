@@ -8,8 +8,8 @@
     },
     {
       "type": "registry",
-      "name": "hackathons_alex-w",
-      "module_id": "hackathons:alex-w",
+      "name": "hackathons_fruits",
+      "module_id": "hackathons:fruits",
       "version": "latest"
     }
   ],
@@ -25,7 +25,7 @@
     {
       "name": "simjam-test",
       "api": "rdk:service:generic",
-      "model": "hackathons:alex-w:simjam-test",
+      "model": "hackathons:fruits:simjam-test",
       "attributes": {
         "world": "sim-world"
       }
